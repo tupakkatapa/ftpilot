@@ -1,0 +1,12 @@
+[package]
+name = "ftpilot"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ftpilot-cli = { path = "../ftpilot-cli" }
+clap.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+serde_json.workspace = true
+tokio.workspace = true

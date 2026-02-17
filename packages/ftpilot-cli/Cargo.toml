@@ -1,0 +1,19 @@
+[package]
+name = "ftpilot-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+suppaftp.workspace = true
+tokio.workspace = true
+
+[lib]
+name = "ftpilot_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ftpilot-cli"
+path = "src/main.rs"

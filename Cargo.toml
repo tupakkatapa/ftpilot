@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "packages/ftpilot",
+    "packages/ftpilot-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+ratatui = "0.29"
+crossterm = "0.29"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+clap = { version = "4.5.58", features = ["derive"] }
+suppaftp = "8.0.2"
+tokio = { version = "1.49", features = ["full"] }

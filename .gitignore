@@ -1,0 +1,12 @@
+.direnv/
+result
+target/
+*.rs.bk
+.pre-commit-config.yaml
+.claude
+CLAUDE.md
+
+# Runtime artifacts
+downloads/
+scans/
+logs/
