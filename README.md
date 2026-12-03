@@ -1,5 +1,8 @@
 # ftpilot
 
+> [!WARNING]
+> 100% vibecoded. Use at your own risk.
+
 Internet-wide anonymous FTP scanner. Discovers open servers with masscan, probes for anonymous access, and lets you browse results in a TUI.
 
 ## Usage
